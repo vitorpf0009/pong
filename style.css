@@ -1,0 +1,178 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #101418;
+    color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 42px;
+    letter-spacing: 5px;
+}
+
+header h1 span {
+    color: #39ff88;
+}
+
+header p {
+    color: #9ba5ae;
+    margin-top: 8px;
+}
+
+.game-panel {
+    background: #1b2229;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #303a43;
+}
+
+.scoreboard {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.scoreboard div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.scoreboard span {
+    color: #9ba5ae;
+    font-size: 12px;
+}
+
+.scoreboard strong {
+    font-size: 32px;
+    color: #39ff88;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #080c10;
+    border: 2px solid #39ff88;
+    border-radius: 5px;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+button {
+    background: #39ff88;
+    color: #101418;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #20d96c;
+}
+
+.instructions {
+    text-align: center;
+    color: #9ba5ae;
+    margin-top: 18px;
+    font-size: 13px;
+}
+
+.telemetry {
+    margin-top: 25px;
+    background: #1b2229;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #303a43;
+}
+
+.telemetry h2 {
+    color: #39ff88;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.mqtt-config {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.mqtt-config input {
+    flex: 1;
+    background: #101820;
+    border: 1px solid #303a43;
+    border-radius: 6px;
+    padding: 10px 14px;
+    color: white;
+    font-size: 13px;
+}
+
+.mqtt-config input:focus {
+    outline: none;
+    border-color: #39ff88;
+}
+
+.info {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.info div {
+    background: #101820;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.info span {
+    display: block;
+    color: #9ba5ae;
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+
+.info strong {
+    font-size: 16px;
+}
+
+@media (max-width: 600px) {
+    .game-panel {
+        padding: 12px;
+    }
+
+    .info {
+        grid-template-columns: 1fr;
+    }
+
+    .scoreboard {
+        gap: 60px;
+    }
+}

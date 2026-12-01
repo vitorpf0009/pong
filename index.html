@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pong IoT</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <header>
+            <h1>PONG <span>IoT</span></h1>
+            <p>Jogo conectado com ESP32 e MQTT</p>
+        </header>
+
+        <section class="game-panel">
+
+            <div class="scoreboard">
+                <div>
+                    <span>JOGADOR</span>
+                    <strong id="playerScore">0</strong>
+                </div>
+
+                <div>
+                    <span>CPU</span>
+                    <strong id="cpuScore">0</strong>
+                </div>
+            </div>
+
+            <canvas id="game" width="900" height="500"></canvas>
+
+            <div class="controls">
+                <button id="startButton">Iniciar jogo</button>
+                <button id="pauseButton">Pausar</button>
+            </div>
+
+            <p class="instructions">
+                Utilize W / S ou as setas ↑ / ↓ para movimentar a barra, ou conecte o ESP32 via MQTT.
+            </p>
+
+        </section>
+
+        <section class="telemetry">
+
+            <h2>Monitoramento IoT</h2>
+
+            <div class="mqtt-config">
+                <input type="text" id="brokerUrl" placeholder="ws://broker.hivemq.com:8000/mqtt" value="ws://broker.hivemq.com:8000/mqtt" />
+                <button id="mqttConnect">Conectar</button>
+            </div>
+
+            <div class="info">
+                <div>
+                    <span>Conexão MQTT</span>
+                    <strong id="mqttStatus">Desconectado</strong>
+                </div>
+
+                <div>
+                    <span>Potenciômetro Jogador</span>
+                    <strong id="playerPosition">—</strong>
+                </div>
+
+                <div>
+                    <span>Potenciômetro CPU</span>
+                    <strong id="cpuPosition">—</strong>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="https://unpkg.com/mqtt/dist/mqtt.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
