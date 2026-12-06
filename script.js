@@ -13,7 +13,7 @@ const HEIGHT = canvas.height;
 
 const paddle = { width: 12, height: 100, x: 25, y: HEIGHT / 2 - 50, speed: 420 };
 const cpu    = { width: 12, height: 100, x: WIDTH - 37, y: HEIGHT / 2 - 50, speed: 300 };
-const ball   = { x: WIDTH / 2, y: HEIGHT / 2, size: 12, speedX: 300, speedY: 180 };
+const ball   = { x: WIDTH / 2, y: HEIGHT / 2, size: 12, speedX: 180, speedY: 100 };
 
 let playerScore = 0;
 let cpuScore = 0;
@@ -105,8 +105,8 @@ function updateScore() {
 function resetBall(direction = 1) {
     ball.x = WIDTH / 2;
     ball.y = HEIGHT / 2;
-    ball.speedX = 300 * direction;
-    ball.speedY = (Math.random() * 240) - 120;
+    ball.speedX = 180 * direction;
+    ball.speedY = (Math.random() * 140) - 70;
 }
 
 function movePlayer(dt) {
