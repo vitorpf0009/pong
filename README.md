@@ -143,11 +143,7 @@ Esse modo alternativo permite testar o jogo mesmo sem o circuito.
 ## 8. Como executar
 
 ### 8.1 ESP32 no Wokwi
-
-1. Acessar wokwi.com e criar um projeto **ESP32**.
-2. Colar o conteúdo de `sketch.ino` e de `diagram.json` nas abas correspondentes.
-3. Adicionar a biblioteca **PubSubClient** em `libraries.txt`.
-4. Clicar em **Play**. O Serial Monitor deve mostrar a conexão com o Wi-Fi e com o broker.
+https://wokwi.com/projects/482613960765990913
 
 ### 8.2 Página web
 
